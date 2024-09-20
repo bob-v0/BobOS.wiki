@@ -34,7 +34,7 @@ Here is my list of topics of interest
 * PCI
 * ACPI
 * PCI
-* SATA / SCSI
+* IDE / SATA / SCSI
 * DMA
 * Timer
 * Realtime clock
