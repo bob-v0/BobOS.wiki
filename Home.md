@@ -16,6 +16,7 @@ Here is my list of topics of interest
 * virtual memory management
 * kmalloc
 
+
 ### Process Management
 * User mode execution
 * System calls
@@ -33,6 +34,12 @@ Here is my list of topics of interest
 * PCI
 * ACPI
 * PCI
+* DMA
+* Timer
+* Realtime clock
+* Ps2
+* Speaker
+* USB
 
 #### Filesystem
 * FAT12/16
